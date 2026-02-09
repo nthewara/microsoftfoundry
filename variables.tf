@@ -61,6 +61,12 @@ variable "bastionprovision" {
   default     = false
 }
 
+variable "deploy_monitoring" {
+  description = "Deploy Azure Dashboard and Workbook for monitoring"
+  type        = bool
+  default     = true
+}
+
 variable "fwsku" {
   description = "Azure Firewall SKU"
   type        = string
